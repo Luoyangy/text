@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作业之小p优优介绍</title>
+    <style>
+       .imgstyle{
+           width: 200px;
+           height: 200px;
+           border-radius: 50%;
+           margin: auto;
+           box-shadow: 0 0 10px #666;
+           opacity: 0.8;
+           display: block;
+           animation: rotateIn 1s ease-out forwards;
+           border-style: dashed;
+           border-color: aqua;
+       }
+       .container{
+           width: 100%;
+           height: 100%;
+           background: linear-gradient(to right,#d8fafe,#abdbf0,#e0f7fa);
+           margin: 0;
+           min-height: 100vh;
+           padding: 20px;
+           background-size: 300% 300%;
+           animation: bgShift 15s linear infinite;
+       }
+       .character-container {
+           display: flex;
+           flex-wrap: wrap;
+           justify-content: center;
+           gap: 30px;
+           max-width: 1200px;
+           margin: 0 auto;
+           padding: 20px 0;
+       }
+       .character-item {
+           text-align: center;
+           flex: 0 0 calc(33.333% - 30px);
+           min-width: 250px;
+           padding: 15px;
+           background: rgba(255, 255, 255, 0.7);
+           border-radius: 15px;
+           box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+           transition: transform 0.3s ease;
+           animation: float 3s ease-in-out infinite, breath 4s ease-in-out infinite, fadeIn 0.8s ease-out forwards;
+           
+       }
+       .imgstyle:hover {
+           animation: bounce 0.5s ease, imgGlow 0.3s ease forwards; 
+           opacity: 1; 
+           transform: scale(1.1); 
+           box-shadow: 0 0 25px rgba(0, 255, 255, 1);
+       }
+          @keyframes bounce {
+             0%,100% { transform: scale(1); }
+             50% { transform: scale(1.2) translateY(-10px); }
+       }
+       @keyframes rotateIn {
+             from { opacity: 0; transform: rotate(-180deg) scale(0.5); }
+             to { opacity: 0.8; transform: rotate(0) scale(1); }
+       }
+       p{
+           font-family: 'Courier New', Courier, monospace;
+           font-optical-sizing: auto;
+           color: rgb(54, 99, 99);
+           text-align: center;
+       }
+       h3,h4{
+           font-family: 'Courier New', Courier, monospace;
+           font-optical-sizing: auto;
+           color: rgb(67, 103, 103);
+           text-align: center;
+       }
+       .imgstyle:hover {
+           animation: bounce 0.5s ease, imgGlow 0.3s ease forwards;
+           opacity: 1;
+           transform: scale(1.1);
+           box-shadow: 0 0 25px rgba(0, 255, 255, 1);
+        }
+        
+        .scroll-text-left {
+            position: absolute;
+            left: 30px;
+            bottom: 10px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 28px;
+            font-weight: 900;
+            color: rgb(28, 70, 70);
+            transform: rotate(-8deg);
+            text-shadow: 0 0 10px rgba(255,255,255,0.8), 0 0 15px rgba(0,255,255,0.5);
+            line-height: 100px;
+        }
+        .scroll-text-right {
+            position: absolute;
+            right: 30px;
+            bottom: 10px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 28px;
+            font-weight: 900;
+            color: rgb(28, 70, 70);
+            transform: rotate(6deg);
+            text-shadow: 0 0 10px rgba(255,255,255,0.8), 0 0 15px rgba(0,255,255,0.5);
+            line-height: 100px;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="container">
+          <div class="scroll-text-left">This is my frends! <br>   HELLO!!!</div>
+          <div class="scroll-text-right">小p优优与ta的朋友 <br>你们好呀~</div>
+          <div>
+              <img src="./ca1349540923dd54afdc338bd909b3de9d8248a2.webp" class="imgstyle">     
+              <p>英文名“POCOYO”</p>
+              <h3>西班牙语意思为“小小的我”</h3>
+              <h4>小P优优是一个蓝色小人，有着一群快乐的动物朋友，粉色的大象艾丽，黄色的鸭子巴托，红色的章鱼弗雷德，棕色的小狗鲁拉，还有绿色的瞌睡鸟和鸟宝宝，小小的毛毛虫。</h4>
+              <div class="character-container">
+                  <div class="character-item" style="animation-delay: 0.2s;">
+                    <img src="./0df431adcbef76094b36f393d286b4cc7cd98d103031.webp"class="imgstyle" alt="">
+                    <p>艾丽</p>
+                  </div>
+                  <div class="character-item" style="animation-delay: 0.4s;">
+                    <img src="./34fae6cd7b899e510fb3df63befcce33c895d143a70a.webp" class="imgstyle" alt="">
+                    <p>贝贝</p>
+                  </div>
+                  <div class="character-item" style="animation-delay: 0.6s;">
+                    <img src="./730e0cf3d7ca7bcb0a46df2142527c63f6246b600233.webp" class="imgstyle" alt="">
+                    <p>巴托</p>
+                  </div>
+                  <div class="character-item" style="animation-delay: 0.8s;">
+                    <img src="./960a304e251f95cad1c804e1354c683e6709c93df46a.webp" class="imgstyle" alt="">
+                    <p>妮娜</p>
+                  </div>
+                  <div class="character-item" style="animation-delay: 1.0s;">
+                    <img src="./d058ccbf6c81800a19d82a7d4d6e24fa828ba61ee936.webp" class="imgstyle" alt="">
+                    <p>瞌睡鸟</p>
+                  </div>
+                  <div class="character-item" style="animation-delay: 1.2s;">
+                    <img src="./38dbb6fd5266d016092463556b70c30735fae6cd9f00.webp" class="imgstyle" alt="">
+                    <p>弗雷德</p>
+                  </div>
+                  <div class="character-item" style="animation-delay: 1.4s;">
+                    <img src="./8c1001e93901213fb80e13a9a8bc21d12f2eb9383f08.webp" class="imgstyle" alt="">
+                    <p>鲁拉</p>
+                  </div>
+                  <div class="character-item" style="animation-delay: 1.6s;">
+                    <img src="./adaf2edda3cc7cd98d106583c55a363fb80e7bec3b6f.webp" class="imgstyle" alt="">
+                    <p>罗伯特</p>
+                  </div>
+              </div>
+        </div>
+
+    </div>
+</body>
+</html>
